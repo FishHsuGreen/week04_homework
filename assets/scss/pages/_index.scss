@@ -1,0 +1,386 @@
+.banner{
+	background-image: url("../images/home-header.png");
+	background-size: cover;
+	height: calc(100vh - 80px);
+	color: $secondary ;
+}
+
+.banner-wrapper{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-end;
+	height: 100%;
+}
+
+.banner-title{
+	font-size: 64px;
+	font-weight: 700;
+}
+
+.banner-subtitle{
+	font-size: 36px;
+}
+
+.banner-link{
+	padding: 6px 12px;
+	font-size: 20px;
+	background: #AA0601;
+	color:white;
+}
+
+@media(max-width:992px){
+
+	.banner{
+		background-image: url("../images/home-header-sm.png");
+	}
+}
+
+@media(max-width:767px){
+	.banner-title{
+		font-size: 24px;
+	}
+	
+	.banner-subtitle{
+		font-size: 16px;
+	}
+	
+	.banner-link{
+		padding: 6px 12px;
+		font-size: 20px;
+		background: #AA0601;
+		color:white;
+	}
+}
+
+.feature{
+	background-color: #FBF2F2;
+}
+
+.feature-list{
+	display: flex;
+	flex-wrap: wrap; /*切換到平板or手機版時卡片會呈兩個or一個排列，設定此才能換行*/
+	gap: 24px;	
+}
+
+.feature-list .card{
+	width: calc(25% - 18px);
+}
+
+@media (max-width:992px){
+	.feature-list .card{
+		width: calc(50% - 12px);
+	}
+}
+
+@media (max-width:576px){
+
+	.feature-list .card{
+		width: 100%;
+	}
+}
+
+.feature-list .card-header{
+	margin-bottom: 8px;
+}
+
+.feature-list .card-title{
+	font-size: 24px;
+	font-weight: 700;
+	color:#650300;
+}
+
+.feature-list .card-img{
+	width: 100px;
+	margin-bottom: 24px;
+}
+
+.classic-list{
+	display: flex;
+	gap: 24px;
+}
+
+.classic-list .card-title{
+	font-size: 48px;
+	color: #AA0601;
+	font-style: italic;
+	font-weight: 900;
+	text-align: center;
+}
+
+@media(max-width:992px){
+	.classic-list{
+		flex-direction: column;
+		align-items: center;
+		flex-wrap: wrap;
+	}
+
+	.classic-list .card{
+		max-width: 336px;
+	}
+}
+
+@media (max-width:576px){
+	.classic-list .card{
+		max-width: 348 px;
+	}
+}
+
+.cobrand{
+	background-image: url(../images/index-bg.png);
+	background-size: cover;
+}
+
+.cobrand-list{
+	display: flex;
+}
+
+.cobrand-list .card{
+	width: 50%;
+}
+
+.cobrand-list .card-title{
+	font-size: 48px;
+	font-style: italic;
+	color: #AA0601;
+	font-weight: 900;
+	text-align: center;
+	background: white;
+}
+
+.cobrand-list .card-img{
+	height: 240px;
+	background-position: center;
+}
+
+.cobrand-list .card-img-double{
+	background-image: url(../images/home-section4-1.png);
+	background-size: cover;
+}
+
+.cobrand-list .card-img-youth{
+	background-image: url(../images/home-section4-2.png);
+	background-size: cover;
+
+}
+
+@media(max-width:992px){
+	.cobrand-list{
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+
+	.cobrand-list .card{
+		width: 100%;
+		max-width: 696px;
+	}
+
+	.cobrand-list .card:not(last-child) {
+		margin-top: 24px;
+	  }
+}
+
+@media(max-width:576px){
+	.cobrand-list .card-img-double{
+		background-image: url(../images/home-section4-1-sm.png);
+		background-size: cover;
+	}
+
+	.cobrand-list .card-img-youth{
+		background-image: url(../images/home-section4-2-sm.png);
+		background-size: cover;
+	}
+
+	.cobrand-list .card{
+		max-width: 348px;
+	}
+}
+
+.recommend-list{
+	display: flex;
+	gap: 24px;
+}
+
+.recommend-list .card{
+	box-shadow: 0px 2px 6px #00000029;
+	border-radius: 4px;
+	display: flex;
+    flex-direction: column;
+}
+
+.recommend-list .card-body{
+	padding: 16px;
+	height: 100%;
+}
+
+.recommend-list .card-desc{
+	margin-bottom: 72px;
+}
+
+.recommend-list .card-title{
+	margin-bottom: 8px;
+}
+
+.recommend-list .card-time{
+	font-size: 14px;
+	color:#707070;
+	margin-top: auto;
+}
+
+@media(max-width:992px){
+	.recommend-list{
+		flex-wrap: wrap;
+	}
+
+	.recommend-list .card{
+		width:calc(50% - 12px);
+	}
+}
+
+@media (max-width:576px){
+	.recommend-list{
+		flex-wrap: wrap;
+		flex-direction: column;
+		align-content: center;
+	}
+
+	.recommend-list .card{
+		width: 100%;
+		max-width: 348px;
+	}
+}
+
+.contact{
+	background-color: #FBF2F2;
+}
+
+.contact-form{
+	max-width: 636px;
+	margin: 0 auto;
+}
+
+@media(max-width:992px){
+	.contact-form{
+		max-width: 576px;
+	}
+}
+
+.contact-desc{
+	font-size: 20px;
+	margin-bottom: 24px;
+}
+
+.contact-form-input{
+	display: block;
+	width: 100%;
+	background: #FBF2F2;
+	outline: 0;
+	border: 1px solid #000000;
+	padding: 6px 12px;
+	font-size: 16px;
+}
+
+.contact-form-input::placeholder{  /*更改placeholder的顏色，不使用預設的*/
+	color: rgba(0, 0, 0, 0.2);
+}
+
+.contact-form-label{
+	display: block;
+	margin-bottom: 8px;
+}
+
+.contact-list textarea{
+	resize: none;
+}
+
+.contact-list li:not(last-child){/*表示除了最后一個子元素之外的其他所有子元素加上 margin-bottom: 16px*/
+	margin-bottom: 16px;
+}
+
+.contact-list .agree-item{
+	margin-bottom: 48px;
+}
+
+.contact-list .agree-item input{
+	display: none;
+}
+
+.contact-list .agree-item label{
+	position:relative;
+	padding-left: 20px;
+	display: flex;
+    align-items: flex-start;
+}
+
+.contact-list .agree-item label::before{
+	content: "";
+	display: block;
+	position:absolute;
+	left: 0; /*方框位置*/
+	top: 4px;
+	width: 16px;  /*方框的寬度*/
+	height: 16px; /*方框的高度*/
+	border:2px solid black;
+	background: #FBF2F2;
+	border-radius: 2px; /*圓角*/
+}
+
+.contact-list .agree-item label::after {
+	content: "";
+	display: none;
+	position: absolute;
+	left: 5px; /*勾勾的位置，距離相對定位點往右5px*/
+	top: 4px;  /*勾勾的位置，距離相對定位點往下0px*/
+	width: 6px; /*模擬畫一個勾勾，此為設定勾勾的寬度*/
+	height: 12px;/*模擬畫一個勾勾，此為設定勾勾的高度*/
+	border-bottom: solid 2px white; /*模擬打勾，在方框　下方　加入線條*/
+	border-right: solid 2px white;  /*模擬打勾，在方框　右邊　加入線條*/
+	transform: rotate(45deg);/*順時鐘轉45度，可模擬成一個打勾的圖案*/
+  }
+
+.contact-list .agree-item input:checked ~ label::before{
+	background: #000000;
+}
+
+.contact-list .agree-item input:checked ~ label::after{
+	display: block;
+}
+
+.contact-form-btn{
+	display: block;
+	width: 100%;
+	max-width: 416px;
+	background: #AA0601;
+	color:white;
+	border: none;
+	padding: 16px 0;
+	margin: 0 auto;
+} 
+
+
+
+.content-padding {
+	padding: 80px 0;
+  }
+
+  @media (max-width:576px){
+	.content-padding {
+		padding: 40px 0;
+	  }
+}
+
+.index-title{
+	font-size: 48px;
+	font-weight: 700;
+	margin-bottom: 48px;
+	text-align: center;
+	color: #650300;
+}
+
+@media (max-width:576px){
+	.index-title{
+		font-size: 24px;
+		margin-bottom: 24px;	
+	}
+}
+

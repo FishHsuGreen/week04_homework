@@ -1,0 +1,75 @@
+.header{
+	background: $bg-dark ;
+	padding: 16px 0;
+	width: 100%;
+
+	@include mobile-larger{
+		padding: 0; /*為了消除圖片上、下 padding*/
+    }
+
+	//等於 .header .logo
+	.logo{
+		width: 80px;
+		height: 48px;
+
+		@include mobile-larger{
+			margin: 12px 15px; /*消除圖片上下padding後，重新計算後圖片上下間隔*/
+		}
+	}
+
+	&-wrapper{ 
+		justify-content: space-between;
+		align-items: center;
+	
+		@include mobile-larger{
+			flex-direction: column;
+			align-items: flex-start;	
+		}	
+	}
+
+	.nav{
+
+		&-item{
+			@include mobile-larger{
+				width: 50%;
+				text-align: center;
+			}
+		}
+	
+
+		&-item a{
+			color:#FFFFFF;
+			font-size: 20px;
+			padding: 8px 32px; /*上、下加padding是為了讓按鈕可點選範圍變大*/
+	
+			@include mobile-larger{
+					width: 100%;
+					border:1px solid #FFFFFF;
+			}
+		}
+
+		@include mobile-larger{
+			flex-wrap: wrap;
+			width: 100%;
+			padding: 0 ; /*為了消除手機版按鈕左右 padding*/
+		}
+	}
+
+	.container{
+		@include mobile-larger{
+			padding: 0 ; /*為了消除手機版裡的header按鈕左右 padding*/
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+

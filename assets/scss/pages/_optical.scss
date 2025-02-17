@@ -1,0 +1,84 @@
+.optical-banner{
+    background-image: url(/assets/images/product-header-1.png),url(/assets/images/product-header-2.png);
+    height: 296px; /*此種背景圖寫法需要內容才能撐高高度，此背景圖無內容，所以需要寫高度*/ 
+    background-size: 50% 100%,50% 100%;
+    background-repeat: no-repeat;
+    background-position: left,right;
+
+    @include pad{
+        background-image: url(/assets/images/product-header-sm-1.png),url(/assets/images/product-header-sm-2.png);
+    }
+}
+
+.product-name{
+
+    margin-top: 80px;
+    margin-bottom: 32px;
+    text-align: center;
+
+    h1{
+        font-size: 42px;
+    }
+
+    p{
+        font-size: 32px;
+    }
+}
+
+
+.card-row{
+    flex-wrap: wrap;
+    margin: 0 -12px;
+    row-gap:80px;
+
+    @include pad{
+        row-gap: 40px;
+    }
+}
+
+.column{
+    width: 25%;
+    padding: 0 12px;
+
+    @include pad{
+        width: 50%;
+    }
+
+    @include mobile{
+        width: 100%;
+    }
+}
+
+.card{
+    .card-info{
+        justify-content: space-between;
+
+        h2{
+            font-size: 24px;
+        }
+    
+        p{
+            font-size: 24px;
+            color:#AA0601;
+        }
+    }
+
+    .card-color{
+
+        .card-color-1{
+            width: 24px;
+            height: 24px;
+            background: #5F3E2D;
+            margin-right: 8px;
+        }
+
+        .card-color-2{
+            width: 24px;
+            height: 24px;
+            background: #B75929;
+        }
+    }
+}
+
+
+

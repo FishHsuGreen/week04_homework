@@ -1,0 +1,172 @@
+.blog-nav{
+  background: #650300;
+}
+
+.blog-nav-link{
+  color:#FFFFFF;
+  font-size: 20px;
+  padding: 13px 24px;
+
+  &:hover{
+    color: darken(#FFFFFF, 10%);
+  }
+
+  @include mobile{
+    font-size: 16px;
+    padding: 13px 12px;
+  }
+}
+
+.blog-nav-list{
+
+  @include mobile{
+    width: 100%;
+  }  
+}
+
+.blog-nav-search{
+  font-size: 40px;
+  color:#FFFFFF;
+  &:hover{
+    color:darken(#FFFFFF, 10%)
+  }
+
+  @include mobile{
+		display: none;
+	}
+}
+
+.blog-link{
+  margin-top: 24px;
+  margin-bottom: 8px;
+
+  .blog-link-item{
+    color:#000000;
+    font-size: 16px;
+  }
+}
+
+.blog-tag{
+  .blog-tag-item{
+    color:#AA0601;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 16px;
+
+    @include mobile{
+      font-size: 16px;
+    }
+  }
+
+  h1{
+    font-size: 48px;
+    margin-top: 8px;
+  }
+
+  h2{
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+}
+
+.blog-card-list{
+  width: calc(66.6666% - 48px);
+
+  h1{
+    font-size: 48px;
+    margin-top: 8px;
+
+    @include mobile{
+      font-size: 24px;
+    }
+  }
+
+  h2{
+    font-size: 24pz;
+    font-weight: bold;
+    margin-bottom: 16px;
+
+    @include mobile-larger{
+      margin-bottom: 24px;
+    }
+
+    @include mobile{
+      font-size: 16px;
+    }
+  }
+
+  @include mobile{
+    width: 100%
+  }
+}
+
+.blog-contain:last-child{
+  @include mobile{
+    margin-bottom: 48px;
+  }
+}
+
+.blog-card-item{
+  font-size: 16px;
+  margin-bottom: 40px;
+  p{
+    margin-top: 8px;
+  }
+
+  @include mobile-larger{
+    margin-bottom: 24px;
+  }
+
+  @include mobile{
+    margin-bottom: 16px;
+    
+  }
+}
+
+
+
+.share-link{
+
+  align-items: center;
+  border-bottom: 1px solid #707070;
+  
+  p{
+    margin-right: 16px;
+    font-weight: bold; 
+  }
+
+  a{
+    margin-right: 16px;
+  }
+
+  @include mobile{
+    display: none;
+  }
+}
+
+
+
+.change-page{
+  justify-content: space-between;
+  align-items: center;
+  
+  img{
+    height: 16px;
+    width: 16px;
+  }
+}
+
+.blog-right-tag{
+  font-weight: bold;
+  color:#AA0601;
+
+  @include mobile{
+    display: none;
+  }
+}
+
+.change-page{
+  @include mobile{
+    display: none;
+  }
+}

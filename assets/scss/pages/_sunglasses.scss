@@ -1,0 +1,78 @@
+.sunglasses-banner{
+    background-image: url(/assets/images/product-header-3.png),url(/assets/images/product-header-4.png);
+    height: 296px ;
+    background-size:50% 100%,50% 100% ;
+    background-repeat: no-repeat ;
+    background-position: left,right ;
+    
+    @include pad{
+        background-image: url(/assets/images/product-header-sm-3.png),url(/assets/images/product-header-sm-4.png);
+    }
+}
+
+.product-name{
+    h1{
+        font-size: 42px;
+    }
+
+    p{
+        font-size: 32px;
+    }
+
+    @include mobile{
+        margin-top: 40px;
+        margin-bottom: 24px;
+
+        h1{
+            font-size: 24px;
+        }
+
+        p{
+            font-size: 24px;
+        }
+    }
+}
+
+.row{
+    flex-wrap: wrap;
+    margin-left: -12px;
+    margin-right: -12px;
+    row-gap: 80px;
+
+    @include pad {
+        row-gap: 40px;
+    }
+
+    @include mobile{
+        row-gap: 24px;
+    }
+}
+
+.column{
+    width: 33.33%;
+    padding: 0 12px;
+
+    @include pad{
+        width: 50%;
+    }
+
+    @include mobile{
+        width: 100%;
+    }
+}
+
+.card-info{
+    h2{
+        font-size: 24px;
+    }
+
+    p{
+        font-size: 24px;
+    }
+}
+
+
+
+
+
+

@@ -1,0 +1,128 @@
+.blog-title{
+    font-size: 48px;
+    font-weight: bold;
+    border-left:8px solid #9F1213;
+    margin-top: 96px;
+    margin-bottom: 32px;
+    padding-left: 16px;
+
+    @include mobile-larger{
+        margin-top: 80px;
+        margin-bottom: 40px;
+    }
+
+    @include mobile{
+        font-size: 24px;
+        margin-top: 40px;
+        margin-bottom: 24px;
+    }
+}
+
+.blog-card{
+
+    margin-bottom: 60px;
+
+    @include pad{
+        margin-bottom: 24px;
+    }
+
+    @include mobile{
+        flex-direction: column;
+        margin-bottom: 24px;
+
+        .card-container{
+            width: 100%;
+        }
+
+        .blog-card-desc{
+            display: flex;
+            justify-content: between;
+        }
+    }
+}
+
+.card-img{
+    width: calc(50% - 12px);
+    margin-right: 24px;
+
+    img{
+        width: 100%;
+        height: 100%;
+    }
+
+    @include mobile{
+        width: 100%;
+    }
+}
+
+.card-container{
+    width: calc(50% - 12px);
+    flex-direction: column;
+
+    .blog-card-desc{
+        margin-bottom: 16px;
+
+        @include pad{
+            margin-bottom: 4px;
+        }
+
+        @include mobile{
+            margin-bottom: 0px;
+        }
+    }
+
+    h1{
+        font-size: 32px;
+        color:#650300;
+
+        @include pad{
+            font-size: 24px;
+        }
+    }
+
+    h2{
+        font-size: 20px;
+
+        @include pad{
+            font-size: 16px;
+        }
+    }
+
+    p{
+        font-size: 20px;
+
+        a{
+            display: none;  
+
+            @include pad{
+                display: inline-block;
+            }
+        }
+
+        @include pad{
+            font-size: 16px;
+        }
+    }
+
+ 
+}
+
+@include mobile{
+    .card-container p{
+        display: none;
+    }
+}
+
+.more{
+    margin-top: auto;
+    text-align: right;
+    font-size: 36px;
+    font-weight: bold;
+    color:#650300;
+
+    @include pad{
+        display: none;
+    }
+}
+
+
